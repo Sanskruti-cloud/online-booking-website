@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PinkCinema </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎬 PinkCinema</h1>
+
+<div class="movies">
+
+  <div class="card" onclick="selectMovie('Saathiya')">
+    <img src="poster/Saathiya.webp">
+    <h3>Saathiya</h3>
+    <button>Book Now</button>
+  </div>
+
+  <div class="card" onclick="selectMovie('Salaam Namaste')">
+    <img src="poster/Salaam.jpg">
+    <h3>Salaam Namaste</h3>
+    <button>Book Now</button>
+  </div>
+
+  <div class="card" onclick="selectMovie('New York')">
+    <img src="poster/new.jpg">
+    <h3>New York</h3>
+    <button>Book Now</button>
+  </div>
+
+  <div class="card" onclick="selectMovie('Duniyadari')">
+    <img src="poster/duniyadari.jpg">
+    <h3>Duniyadari</h3>
+    <button>Book Now</button>
+  </div>
+
+</div>
+
+<div class="booking" id="bookingSection">
+  <h2 id="movieName"></h2>
+
+  <div class="seats" id="seatContainer"></div>
+
+  <p>Seats Selected: <span id="count">0</span></p>
+  <p>Total Price: ₹<span id="total">0</span></p>
+
+</div>
+<button onclick="resetAll()">Reset All Data</button>
+<button onclick="makePayment()">Proceed to Payment</button>
+
+<div id="summary" class="summary"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
